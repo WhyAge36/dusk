@@ -1,13 +1,14 @@
 [package]
-name = "moth-ui"
-version.workspace = true
-edition.workspace = true
-license.workspace = true
-description = "The shared look of Moth's apps: palette, fonts, styles, a window without a title bar, toasts and hints."
+name = "dusk"
+version = "0.1.0"
+edition = "2024"
+license = "GPL-3.0-or-later"
+description = "The shared look of Moth, Silverfish and their siblings: palette, fonts, styles, a window without a title bar, toasts, hints and motion."
+repository = "https://github.com/WhyAge36/dusk"
 
 [dependencies]
 iced = { version = "0.14", features = ["svg", "advanced"] }
-serde.workspace = true
+serde = { version = "1", features = ["derive"] }
 png = { version = "0.18.1", optional = true }
 
 [features]

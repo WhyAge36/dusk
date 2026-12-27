@@ -1,4 +1,4 @@
-//! The look every Moth app shares: near-black, quiet greys, one accent, and
+//! Dusk: the look Moth, Silverfish and their siblings share: near-black, quiet greys, one accent, and
 //! windows without a title bar.
 //!
 //! - [`style`]: the palette, fonts and widget styles.

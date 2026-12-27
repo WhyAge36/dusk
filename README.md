@@ -12,6 +12,8 @@ bar. Built on [iced](https://iced.rs) 0.14.
 - `toast`: the floating confirmation pill.
 - `list`: long lists that only build the rows in view.
 - `slide`: content sliding in, and easing for motion.
+- `symbol`: icons that are SF Symbols on macOS (drawn by the system at run
+  time; the artwork is never shipped) and the app's own SVG elsewhere.
 - `theme`: the `[theme]` table of an app's config (`#rrggbb` colours).
 - `screenshot` (feature): render a window to a PNG and quit, for checking
   the look without a screen.

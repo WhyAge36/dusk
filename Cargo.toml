@@ -7,7 +7,7 @@ description = "The shared look of Moth, Silverfish and their siblings: palette, 
 repository = "https://github.com/WhyAge36/dusk"
 
 [dependencies]
-iced = { version = "0.14", features = ["svg", "advanced"] }
+iced = { version = "0.14", features = ["svg", "image-without-codecs", "advanced"] }
 serde = { version = "1", features = ["derive"] }
 png = { version = "0.18.1", optional = true }
 
@@ -17,5 +17,6 @@ screenshot = ["dep:png"]
 
 [target.'cfg(target_os = "macos")'.dependencies]
 objc2 = "0.6"
-objc2-app-kit = { version = "0.3", default-features = false, features = ["std", "NSResponder", "NSView", "NSWindow", "NSControl", "NSButton"] }
+objc2-app-kit = { version = "0.3", default-features = false, features = ["std", "NSResponder", "NSView", "NSWindow", "NSControl", "NSButton", "NSImage", "NSImageRep", "NSBitmapImageRep", "NSGraphicsContext", "NSGraphics", "NSFontDescriptor", "objc2-core-foundation"] }
+objc2-foundation = { version = "0.3", default-features = false, features = ["std", "NSString", "NSGeometry"] }
 raw-window-handle = "0.6"

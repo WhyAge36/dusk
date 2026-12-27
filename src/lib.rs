@@ -9,6 +9,7 @@
 //! - [`toast`]: the floating confirmation pill.
 //! - [`list`]: long lists that only build the rows in view.
 //! - [`theme`]: the `[theme]` table of an app's config.
+//! - [`symbol`]: icons that are SF Symbols on macOS and SVGs elsewhere.
 //! - [`slide`]: content sliding in, and the easing for motion.
 
 pub mod list;
@@ -18,6 +19,7 @@ mod macos;
 pub mod screenshot;
 pub mod slide;
 pub mod style;
+pub mod symbol;
 pub mod theme;
 pub mod toast;
 pub mod widget;
